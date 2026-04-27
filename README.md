@@ -223,13 +223,4 @@ export WEBHOOK_URL="https://hooks.slack.com/services/..."
 
 ---
 
-## 👥 Tim
-
-| Nama                   | NIM             | Peran                    |
-|------------------------|-----------------|--------------------------|
-| Elvin Darrels Markho   | 235150201111011 | Sistem & Bisnis          |
-| Rafly Januar Raharjo   | 235150401111050 | AI Logic & Algoritma     |
-| Muhamad Fazri Supani   | 235150701111019 | Backend & Deployment     |
-| Zidan Kusuma Putra W.  | 235150307111002 | Computer Vision Engineer |
-| Andan Riski Mustari    | 235150301111002 | Video & Camera Engineer  |
 | Aqilah Akma            | 235150301111017 | System Integrator        |
