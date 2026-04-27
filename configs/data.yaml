@@ -1,0 +1,6 @@
+train: /home/claude/dataset/train/images
+val: /home/claude/dataset/valid/images
+test: /home/claude/dataset/test/images
+
+nc: 7
+names: ['boots', 'helmet', 'no boots', 'no helmet', 'no vest', 'person', 'vest']

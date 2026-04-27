@@ -1,0 +1,15 @@
+"__pycache__/" 
+"runs/" 
+"captures/" 
+"dataset/" 
+"*.zip" 
+".venv/" 
+"venv/" 
+*.pt 
+*.zip
+dataset/captures/ 
+runs/ 
+__pycache__/ 
+*.pt 
+dataset/ 
+*.zip 

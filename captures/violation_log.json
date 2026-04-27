@@ -1,0 +1,1553 @@
+[
+  {
+    "timestamp": "2026-04-22T13:01:46.388072",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130146_388.jpg",
+    "detections": 2
+  },
+  {
+    "timestamp": "2026-04-22T13:01:52.516255",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130152_516.jpg",
+    "detections": 3
+  },
+  {
+    "timestamp": "2026-04-22T13:01:55.542534",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130155_542.jpg",
+    "detections": 2
+  },
+  {
+    "timestamp": "2026-04-22T13:02:00.101357",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_130200_101.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:02:04.464781",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130204_464.jpg",
+    "detections": 4
+  },
+  {
+    "timestamp": "2026-04-22T13:02:07.743829",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130207_743.jpg",
+    "detections": 2
+  },
+  {
+    "timestamp": "2026-04-22T13:02:56.851566",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130256_851.jpg",
+    "detections": 2
+  },
+  {
+    "timestamp": "2026-04-22T13:03:59.478240",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260422_130359_478.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:05:22.535161",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_130522_535.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:05:49.090152",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_130549_090.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:06:11.726488",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_130611_726.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:06:14.816356",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_130614_816.jpg",
+    "detections": 2
+  },
+  {
+    "timestamp": "2026-04-22T13:11:24.209584",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_131124_209.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:13:19.941815",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_131319_941.jpg",
+    "detections": 1
+  },
+  {
+    "timestamp": "2026-04-22T13:13:27.362651",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260422_131327_362.jpg",
+    "detections": 2
+  },
+  {
+    "timestamp": "2026-04-27T08:22:09.489507",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_082209_489.jpg",
+    "detections": 2
+  },
+  {
+    "id": "699973a2-260d-455c-a3ad-295871c8a48a",
+    "timestamp": "2026-04-27T08:22:11.635353",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_082211_634.jpg",
+    "confidence": 0.6546407341957092,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:22:22.912950",
+    "violations": [
+      "no vest",
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_082222_912.jpg",
+    "detections": 3
+  },
+  {
+    "id": "e98f9de1-a576-437d-9be7-598499958889",
+    "timestamp": "2026-04-27T08:22:24.964758",
+    "violations": [
+      "no helmet",
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082224_963.jpg",
+    "confidence": 0.6124305129051208,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:22:25.946862",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082225_946.jpg",
+    "detections": 3
+  },
+  {
+    "id": "53c10d6c-40c3-4774-803a-d4efd7c9fc0a",
+    "timestamp": "2026-04-27T08:22:28.016828",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082228_015.jpg",
+    "confidence": 0.6045371294021606,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:23:24.940686",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082324_940.jpg",
+    "detections": 2
+  },
+  {
+    "id": "655844d2-6382-4514-9cf5-f4252fb6ed9b",
+    "timestamp": "2026-04-27T08:23:27.022625",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082327_021.jpg",
+    "confidence": 0.6021232604980469,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:24:22.231789",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082422_231.jpg",
+    "detections": 2
+  },
+  {
+    "id": "579963c2-d3b3-43b6-8f93-322b149fc638",
+    "timestamp": "2026-04-27T08:24:24.291291",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082424_290.jpg",
+    "confidence": 0.6207897067070007,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:24:42.611941",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082442_611.jpg",
+    "detections": 2
+  },
+  {
+    "id": "48aa354a-99dd-47df-bf58-60055331a44a",
+    "timestamp": "2026-04-27T08:24:44.688225",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_082444_686.jpg",
+    "confidence": 0.6280672550201416,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:33.156107",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083033_156.jpg",
+    "detections": 2
+  },
+  {
+    "id": "93c22b6e-ed29-4068-8509-99baea90a57a",
+    "timestamp": "2026-04-27T08:30:35.199239",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083035_198.jpg",
+    "confidence": 0.6511955857276917,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:36.180653",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083036_180.jpg",
+    "detections": 1
+  },
+  {
+    "id": "5ccc83a9-9b7a-453e-9991-022dad57502a",
+    "timestamp": "2026-04-27T08:30:38.254572",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083038_253.jpg",
+    "confidence": 0.6125118136405945,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:39.264682",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083039_264.jpg",
+    "detections": 2
+  },
+  {
+    "id": "5ff30a70-20ea-4009-9d86-66de182577b7",
+    "timestamp": "2026-04-27T08:30:41.325092",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083041_323.jpg",
+    "confidence": 0.6337854862213135,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:42.311483",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083042_311.jpg",
+    "detections": 2
+  },
+  {
+    "id": "21077b23-7771-47cb-8e1a-a5959e889f5e",
+    "timestamp": "2026-04-27T08:30:44.391423",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083044_389.jpg",
+    "confidence": 0.6859006881713867,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:45.397103",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083045_397.jpg",
+    "detections": 2
+  },
+  {
+    "id": "ab4cf192-83ab-4793-b912-01b83284fd7e",
+    "timestamp": "2026-04-27T08:30:47.453087",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083047_452.jpg",
+    "confidence": 0.6556121110916138,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:48.528759",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083048_528.jpg",
+    "detections": 2
+  },
+  {
+    "id": "92903d2a-e285-4ca7-9c64-c1fff7b3ce58",
+    "timestamp": "2026-04-27T08:30:50.588228",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083050_587.jpg",
+    "confidence": 0.6627751588821411,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:51.606640",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083051_606.jpg",
+    "detections": 2
+  },
+  {
+    "id": "7070996a-cade-4ae4-93df-1d022cd2a338",
+    "timestamp": "2026-04-27T08:30:53.694770",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083053_693.jpg",
+    "confidence": 0.6584644317626953,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:54.661806",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083054_661.jpg",
+    "detections": 2
+  },
+  {
+    "id": "3975e269-70e8-450c-834f-be6a129a3877",
+    "timestamp": "2026-04-27T08:30:56.714766",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083056_713.jpg",
+    "confidence": 0.6527889370918274,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:30:57.674196",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083057_674.jpg",
+    "detections": 2
+  },
+  {
+    "id": "24f672a7-d47b-46f3-82ee-ab9157970f62",
+    "timestamp": "2026-04-27T08:30:59.750072",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083059_749.jpg",
+    "confidence": 0.6668816208839417,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:00.695316",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083100_695.jpg",
+    "detections": 2
+  },
+  {
+    "id": "952f6a34-9fbf-4019-a8d5-d729da119ed5",
+    "timestamp": "2026-04-27T08:31:02.760959",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083102_760.jpg",
+    "confidence": 0.683401346206665,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:03.766435",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083103_766.jpg",
+    "detections": 1
+  },
+  {
+    "id": "f2461883-1f02-44a9-a506-27a2d18b5194",
+    "timestamp": "2026-04-27T08:31:05.863282",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083105_861.jpg",
+    "confidence": 0.6223280429840088,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:06.843473",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083106_843.jpg",
+    "detections": 2
+  },
+  {
+    "id": "e5061ef9-9620-4f2a-9c9c-5ec04bc4c7b1",
+    "timestamp": "2026-04-27T08:31:08.927557",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083108_926.jpg",
+    "confidence": 0.6531985998153687,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:09.941447",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083109_941.jpg",
+    "detections": 2
+  },
+  {
+    "id": "392c9449-25da-48ad-9a91-561a9c968f9a",
+    "timestamp": "2026-04-27T08:31:12.009248",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083112_007.jpg",
+    "confidence": 0.6443300843238831,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:13.004057",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083113_004.jpg",
+    "detections": 2
+  },
+  {
+    "id": "950eed9d-6137-4f3b-82e6-60667f372aab",
+    "timestamp": "2026-04-27T08:31:15.081768",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083115_080.jpg",
+    "confidence": 0.6426933407783508,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:16.112066",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083116_112.jpg",
+    "detections": 1
+  },
+  {
+    "id": "901c3d4a-3613-41b9-b18b-3330800613db",
+    "timestamp": "2026-04-27T08:31:18.200306",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083118_190.jpg",
+    "confidence": 0.6660953760147095,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:31:20.951247",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083120_951.jpg",
+    "detections": 1
+  },
+  {
+    "id": "7bdba0bb-de30-4223-9d1c-f917e02b39ec",
+    "timestamp": "2026-04-27T08:31:23.027490",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083123_026.jpg",
+    "confidence": 0.6108325719833374,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:32:04.471826",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083204_471.jpg",
+    "detections": 2
+  },
+  {
+    "id": "60b1324d-b958-4a14-a26b-1f44e9d2b0cc",
+    "timestamp": "2026-04-27T08:32:06.537232",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083206_536.jpg",
+    "confidence": 0.6009161472320557,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:32:07.936293",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083207_936.jpg",
+    "detections": 1
+  },
+  {
+    "id": "018d5e00-e0b9-4b5f-a7ab-256e6b54dcbe",
+    "timestamp": "2026-04-27T08:32:10.008726",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083210_007.jpg",
+    "confidence": 0.6037135720252991,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:33:08.390535",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083308_390.jpg",
+    "detections": 1
+  },
+  {
+    "id": "ede78f0e-0a92-4032-891c-f14decf2df30",
+    "timestamp": "2026-04-27T08:33:10.441133",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083310_440.jpg",
+    "confidence": 0.642237663269043,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:33:16.380545",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083316_380.jpg",
+    "detections": 1
+  },
+  {
+    "id": "89a920a9-7eb1-438a-9957-d339bcba38fb",
+    "timestamp": "2026-04-27T08:33:18.443125",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_083318_441.jpg",
+    "confidence": 0.6041014194488525,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:41:31.084097",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084131_084.jpg",
+    "detections": 2
+  },
+  {
+    "id": "a77ad1c9-4eae-4fa7-8bc0-7057fe8b5eee",
+    "timestamp": "2026-04-27T08:41:33.151910",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084133_150.jpg",
+    "confidence": 0.601184070110321,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:46:24.779933",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084624_779.jpg",
+    "detections": 2
+  },
+  {
+    "id": "ab1d3f57-da2f-410f-8995-1be5253c7030",
+    "timestamp": "2026-04-27T08:46:26.850092",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084626_849.jpg",
+    "confidence": 0.6041525602340698,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:46:27.829187",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084627_829.jpg",
+    "detections": 4
+  },
+  {
+    "id": "4e9073e5-d598-4037-b40c-6788ba6d1663",
+    "timestamp": "2026-04-27T08:46:29.886806",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084629_885.jpg",
+    "confidence": 0.7551127672195435,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:46:31.086547",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084631_086.jpg",
+    "detections": 4
+  },
+  {
+    "id": "572f2b26-1f94-42cc-8680-0d6c41ee8fb9",
+    "timestamp": "2026-04-27T08:46:33.144791",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084633_143.jpg",
+    "confidence": 0.6105951070785522,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:46:34.116672",
+    "violations": [
+      "no vest",
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_084634_116.jpg",
+    "detections": 3
+  },
+  {
+    "id": "ac1a95fd-5217-4576-ac9b-29290b80e0f3",
+    "timestamp": "2026-04-27T08:46:36.190947",
+    "violations": [
+      "no vest",
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_084636_182.jpg",
+    "confidence": 0.6897433400154114,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:46:37.130285",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084637_130.jpg",
+    "detections": 2
+  },
+  {
+    "id": "49067258-63c4-4a3f-bb81-4d99f5d51dae",
+    "timestamp": "2026-04-27T08:46:39.186097",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084639_185.jpg",
+    "confidence": 0.748825192451477,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:49:06.942486",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084906_942.jpg",
+    "detections": 2
+  },
+  {
+    "id": "6fa24880-b6d4-4ac6-bda2-180e8eb82771",
+    "timestamp": "2026-04-27T08:49:09.011473",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_084909_010.jpg",
+    "confidence": 0.6028559803962708,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:51:31.697198",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085131_697.jpg",
+    "detections": 2
+  },
+  {
+    "id": "5b6f5d2c-d650-4971-9211-3b44e6111311",
+    "timestamp": "2026-04-27T08:51:33.748313",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085133_747.jpg",
+    "confidence": 0.60305255651474,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:51:35.898625",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085135_898.jpg",
+    "detections": 2
+  },
+  {
+    "id": "fba0b35e-c683-4c30-a18b-48958ded1d7e",
+    "timestamp": "2026-04-27T08:51:37.968455",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085137_967.jpg",
+    "confidence": 0.6223706603050232,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:52:20.643510",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085220_643.jpg",
+    "detections": 1
+  },
+  {
+    "id": "c1b576e6-1194-4576-8f33-380e72429c3d",
+    "timestamp": "2026-04-27T08:52:22.726472",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085222_725.jpg",
+    "confidence": 0.6469892859458923,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:52:32.042975",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085232_042.jpg",
+    "detections": 2
+  },
+  {
+    "id": "33fb6e48-12ae-42c6-bf96-c4904529b1ec",
+    "timestamp": "2026-04-27T08:52:34.168969",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085234_166.jpg",
+    "confidence": 0.6215224862098694,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:52:44.359633",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085244_359.jpg",
+    "detections": 1
+  },
+  {
+    "id": "3c8b4048-caf0-49e4-b053-5ae538f002e7",
+    "timestamp": "2026-04-27T08:52:46.455424",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085246_454.jpg",
+    "confidence": 0.6014643311500549,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:52:47.391185",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085247_391.jpg",
+    "detections": 3
+  },
+  {
+    "id": "f6840895-b4a6-4a8a-ac66-d6b3c60a98e4",
+    "timestamp": "2026-04-27T08:52:49.465535",
+    "violations": [
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_085249_464.jpg",
+    "confidence": 0.6669915318489075,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:56:15.124751",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085615_124.jpg",
+    "detections": 2
+  },
+  {
+    "id": "8b44eec2-8ae5-4797-9725-811e9aec8dd5",
+    "timestamp": "2026-04-27T08:56:17.197811",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085617_196.jpg",
+    "confidence": 0.600886881351471,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:56:25.699171",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085625_699.jpg",
+    "detections": 2
+  },
+  {
+    "id": "4a029489-9050-4634-beea-6ec2377f0294",
+    "timestamp": "2026-04-27T08:56:27.767399",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085627_766.jpg",
+    "confidence": 0.6039186120033264,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:56:29.453837",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085629_453.jpg",
+    "detections": 2
+  },
+  {
+    "id": "311eded3-b8a2-4560-b427-92f4588fcf6e",
+    "timestamp": "2026-04-27T08:56:31.531582",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085631_530.jpg",
+    "confidence": 0.6212279200553894,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:56:53.706855",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085653_706.jpg",
+    "detections": 2
+  },
+  {
+    "id": "bd3616a9-caaf-4d8a-8c18-999c0c4f90d4",
+    "timestamp": "2026-04-27T08:56:55.794761",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085655_783.jpg",
+    "confidence": 0.6204464435577393,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:56:57.207748",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085657_207.jpg",
+    "detections": 2
+  },
+  {
+    "id": "354b5d39-d0dc-48d5-bb2b-866bb4feba23",
+    "timestamp": "2026-04-27T08:56:59.304408",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085659_295.jpg",
+    "confidence": 0.604083240032196,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:57:00.284834",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085700_284.jpg",
+    "detections": 2
+  },
+  {
+    "id": "2214a4a4-ce47-48d4-b06c-e1e7955cc68e",
+    "timestamp": "2026-04-27T08:57:02.354995",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085702_349.jpg",
+    "confidence": 0.6139065623283386,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:57:40.222588",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085740_222.jpg",
+    "detections": 2
+  },
+  {
+    "id": "62ffd7d3-fce4-4709-a531-8a29aa1fb588",
+    "timestamp": "2026-04-27T08:57:42.316560",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085742_315.jpg",
+    "confidence": 0.6040199398994446,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:57:43.419435",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085743_419.jpg",
+    "detections": 2
+  },
+  {
+    "id": "489425b1-9706-423e-80ca-777c7e7b4514",
+    "timestamp": "2026-04-27T08:57:45.491669",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085745_490.jpg",
+    "confidence": 0.6134752631187439,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:57:46.444526",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085746_444.jpg",
+    "detections": 2
+  },
+  {
+    "id": "3f958795-edc9-4ed8-82f0-3a38af00e869",
+    "timestamp": "2026-04-27T08:57:48.499604",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085748_498.jpg",
+    "confidence": 0.6309589743614197,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:58:20.220527",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085820_220.jpg",
+    "detections": 2
+  },
+  {
+    "id": "81973120-6477-4c19-b7ed-5fd665e6bac6",
+    "timestamp": "2026-04-27T08:58:22.287850",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085822_286.jpg",
+    "confidence": 0.6402263045310974,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:58:26.495876",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085826_495.jpg",
+    "detections": 2
+  },
+  {
+    "id": "a6fe9fec-e902-44b4-b835-676a57e6bda2",
+    "timestamp": "2026-04-27T08:58:28.568360",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085828_567.jpg",
+    "confidence": 0.6030513644218445,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:58:29.917587",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085829_917.jpg",
+    "detections": 2
+  },
+  {
+    "id": "ff102b2c-e906-4a99-b3ab-b547d2932ed4",
+    "timestamp": "2026-04-27T08:58:32.023843",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085832_022.jpg",
+    "confidence": 0.6244083046913147,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:58:50.203045",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085850_203.jpg",
+    "detections": 2
+  },
+  {
+    "id": "19b698c4-9629-4155-aec0-ca5e3d35303a",
+    "timestamp": "2026-04-27T08:58:52.270573",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085852_269.jpg",
+    "confidence": 0.6126645803451538,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:58:53.274924",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085853_274.jpg",
+    "detections": 2
+  },
+  {
+    "id": "d7202573-4c39-4b24-a813-78e9814ee092",
+    "timestamp": "2026-04-27T08:58:55.341412",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085855_340.jpg",
+    "confidence": 0.6036455035209656,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:58:57.453326",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085857_453.jpg",
+    "detections": 2
+  },
+  {
+    "id": "ea261043-d31e-4d9d-9124-65f3e77edfdc",
+    "timestamp": "2026-04-27T08:58:59.511194",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085859_510.jpg",
+    "confidence": 0.6033289432525635,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:59:41.383787",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085941_383.jpg",
+    "detections": 2
+  },
+  {
+    "id": "7835ef8e-e403-4fe1-8dce-c91ed9d47f64",
+    "timestamp": "2026-04-27T08:59:43.470427",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085943_469.jpg",
+    "confidence": 0.628639817237854,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T08:59:50.948568",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085950_948.jpg",
+    "detections": 2
+  },
+  {
+    "id": "54d878f8-fc57-4d06-a169-2b0588f9ffb0",
+    "timestamp": "2026-04-27T08:59:53.027863",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_085953_027.jpg",
+    "confidence": 0.600176990032196,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:00:50.997880",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090050_997.jpg",
+    "detections": 2
+  },
+  {
+    "id": "95601cd4-3c1b-4993-9ecb-4fbcff7ec91f",
+    "timestamp": "2026-04-27T09:00:53.062221",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090053_061.jpg",
+    "confidence": 0.6159152388572693,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:00:55.790548",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090055_790.jpg",
+    "detections": 2
+  },
+  {
+    "id": "7a37db7c-5c75-488b-bb02-b2d78a35a46a",
+    "timestamp": "2026-04-27T09:00:57.850439",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090057_849.jpg",
+    "confidence": 0.6156352758407593,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:00:58.828012",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090058_828.jpg",
+    "detections": 2
+  },
+  {
+    "id": "b7b47ba8-6937-4b69-b8b4-36f4b79252d8",
+    "timestamp": "2026-04-27T09:01:00.902819",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090100_901.jpg",
+    "confidence": 0.6280227303504944,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:01:18.003221",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090118_003.jpg",
+    "detections": 2
+  },
+  {
+    "id": "a2ddf358-48b5-4a17-a36f-d500b5b8c714",
+    "timestamp": "2026-04-27T09:01:20.086872",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090120_085.jpg",
+    "confidence": 0.6177704334259033,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:01:47.156026",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090147_156.jpg",
+    "detections": 2
+  },
+  {
+    "id": "3b50526a-4757-466a-a7f4-39295aaa9c19",
+    "timestamp": "2026-04-27T09:01:49.229233",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090149_228.jpg",
+    "confidence": 0.617234468460083,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:02:06.705673",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090206_705.jpg",
+    "detections": 2
+  },
+  {
+    "id": "183516ff-e33f-4990-8f78-d08ad8b6ee8c",
+    "timestamp": "2026-04-27T09:02:08.777453",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090208_775.jpg",
+    "confidence": 0.6007190346717834,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:02:35.669814",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090235_669.jpg",
+    "detections": 2
+  },
+  {
+    "id": "96228624-f889-4b5a-97cd-9a2d433b6135",
+    "timestamp": "2026-04-27T09:02:37.741914",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090237_740.jpg",
+    "confidence": 0.6226450800895691,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:02:52.608874",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090252_608.jpg",
+    "detections": 2
+  },
+  {
+    "id": "ff36ca9f-79ac-4ba6-b1e3-0821f4208622",
+    "timestamp": "2026-04-27T09:02:54.673084",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090254_671.jpg",
+    "confidence": 0.6089366674423218,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:03:24.976297",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090324_976.jpg",
+    "detections": 2
+  },
+  {
+    "id": "40368523-3591-4a6e-928a-9eaa386fd57e",
+    "timestamp": "2026-04-27T09:03:27.048588",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090327_047.jpg",
+    "confidence": 0.6083190441131592,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:03:31.820027",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090331_820.jpg",
+    "detections": 2
+  },
+  {
+    "id": "6660dba3-9e6e-4291-9e1d-235865b271dc",
+    "timestamp": "2026-04-27T09:03:33.885799",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090333_884.jpg",
+    "confidence": 0.612736701965332,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:03:45.437108",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090345_437.jpg",
+    "detections": 2
+  },
+  {
+    "id": "a14e07f4-36bc-4f64-adae-95e7e085304e",
+    "timestamp": "2026-04-27T09:03:47.525811",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090347_524.jpg",
+    "confidence": 0.6499699354171753,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:03:49.360725",
+    "violations": [
+      "no vest",
+      "no helmet"
+    ],
+    "image_path": "captures\\violation_20260427_090349_360.jpg",
+    "detections": 3
+  },
+  {
+    "id": "f919de3f-8255-418b-9192-b7c937f64ef1",
+    "timestamp": "2026-04-27T09:03:51.424838",
+    "violations": [
+      "no helmet",
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090351_423.jpg",
+    "confidence": 0.6520190238952637,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:04:15.214923",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090415_214.jpg",
+    "detections": 2
+  },
+  {
+    "id": "5b06f69e-ff61-4e77-9afc-9c01a3882905",
+    "timestamp": "2026-04-27T09:04:17.274402",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090417_273.jpg",
+    "confidence": 0.6028808355331421,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:04:20.751221",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090420_751.jpg",
+    "detections": 2
+  },
+  {
+    "id": "f0632714-6559-40c4-ac34-fc5de14d4be1",
+    "timestamp": "2026-04-27T09:04:22.828758",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090422_827.jpg",
+    "confidence": 0.6040495038032532,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:04:23.784500",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090423_784.jpg",
+    "detections": 2
+  },
+  {
+    "id": "bb9c84f3-bc6a-4fbf-bdcd-0194aef83d0f",
+    "timestamp": "2026-04-27T09:04:25.849048",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090425_848.jpg",
+    "confidence": 0.6147234439849854,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:04:51.671361",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090451_671.jpg",
+    "detections": 2
+  },
+  {
+    "id": "a699f2b0-4b5f-4c64-8230-b628684c0fd9",
+    "timestamp": "2026-04-27T09:04:53.731032",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_090453_729.jpg",
+    "confidence": 0.6181899905204773,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:11:22.175751",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_091122_175.jpg",
+    "detections": 2
+  },
+  {
+    "id": "119d0548-cf05-4280-b75b-f9cf9bb3ede2",
+    "timestamp": "2026-04-27T09:11:24.259885",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_091124_258.jpg",
+    "confidence": 0.6443573236465454,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:13:46.555497",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_091346_555.jpg",
+    "detections": 2
+  },
+  {
+    "id": "d9805341-3af3-4f95-bd88-d65c80039f0c",
+    "timestamp": "2026-04-27T09:13:48.618005",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_091348_617.jpg",
+    "confidence": 0.606703519821167,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  },
+  {
+    "timestamp": "2026-04-27T09:14:09.538446",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_091409_538.jpg",
+    "detections": 2
+  },
+  {
+    "id": "18ac4c79-872d-4455-baba-9bb0a3172c48",
+    "timestamp": "2026-04-27T09:14:11.593623",
+    "violations": [
+      "no vest"
+    ],
+    "image_path": "captures\\violation_20260427_091411_592.jpg",
+    "confidence": 0.6126958131790161,
+    "area": "Area A",
+    "camera": "Kamera 1"
+  }
+]
