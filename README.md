@@ -1,226 +1,263 @@
-# 🦺 Sistem Monitoring APD K3 – YOLOv8
-**Kelompok 04 – Universitas Brawijaya 2026**  
-Capstone: *Implementasi Deteksi Otomatis Alat Pelindung Diri Menggunakan YOLO untuk Monitoring K3 Real-Time*
+# 🦺 Sistem Monitoring APD K3 – Panduan Menjalankan Sistem
+**Kelompok 04 – Universitas Brawijaya 2026**
 
 ---
 
-## 📁 Struktur Proyek
+## Prasyarat
+
+Pastikan semua sudah tersedia sebelum menjalankan sistem:
+
+- ✅ Python 3.10+ terinstall
+- ✅ File `best.pt` ada di folder `apd_project`
+- ✅ Semua library terinstall (`pip install -r requirements.txt`)
+- ✅ Webcam tersambung ke laptop
+- ✅ Virtual environment sudah dibuat
+
+---
+
+## Struktur Folder
 
 ```
 apd_project/
-├── dataset/                  ← Dataset YOLOv8 (dari zip Roboflow)
-│   ├── train/images|labels/
-│   ├── valid/images|labels/
-│   ├── test/images|labels/
-│   └── data.yaml
-│
-├── scripts/
-│   ├── train.py              ← Training YOLOv8
-│   ├── evaluate.py           ← Evaluasi model (mAP, per-class)
-│   └── detect_realtime.py    ← Deteksi real-time via webcam
-│
-├── utils/
-│   ├── violation_handler.py  ← Auto-capture + log ke DB/JSON
-│   └── notifier.py           ← Notifikasi email/webhook
-│
 ├── app/
-│   └── dashboard.py          ← Dashboard Streamlit
-│
-├── notebooks/
-│   └── APD_Training_Kelompok04.ipynb  ← Notebook lengkap
-│
-├── captures/                 ← Hasil auto-capture pelanggaran (dibuat otomatis)
-├── runs/                     ← Hasil training (dibuat otomatis)
+│   ├── backend.py          ← REST API FastAPI
+│   ├── dashboard.py        ← Dashboard Streamlit
+│   └── dashboard.html      ← Dashboard HTML (tanpa server)
+├── scripts/
+│   ├── detect_realtime.py  ← Deteksi real-time webcam
+│   ├── evaluate.py         ← Evaluasi model
+│   └── train.py            ← Training model
+├── utils/
+│   ├── ai_integration_client.py  ← Kirim data ke backend
+│   ├── dashboard_client.py       ← Ambil data dari backend
+│   ├── violation_handler.py      ← Auto-capture pelanggaran
+│   └── notifier.py               ← Notifikasi email/Telegram
+├── captures/               ← Hasil auto-capture (dibuat otomatis)
+├── dataset/                ← Dataset YOLOv8
+├── best.pt                 ← Model hasil training
 ├── requirements.txt
-├── docker-compose.yml
-└── README.md
+└── docker-compose.yml
 ```
 
 ---
 
-## ⚙️ Setup & Instalasi
+## Langkah 0 — Aktifkan Virtual Environment
 
-### 1. Clone / ekstrak proyek
-
-```bash
-cd apd_project
-```
-
-### 2. Install dependencies
+Buka terminal VSCode, jalankan setiap kali sebelum memulai:
 
 ```bash
-pip install -r requirements.txt
-```
+# Windows
+cd C:\apd_project_kelompok04\apd_project
+.\.venv\Scripts\Activate.ps1
 
-### 3. Siapkan dataset
-
-Letakkan file zip dataset di folder yang sama, lalu ekstrak:
-
-```bash
-python -c "
-import zipfile
-with zipfile.ZipFile('helmet-vest_and_boots_detection_v8i_yolov8.zip') as z:
-    z.extractall('dataset')
-"
-```
-
-Perbarui path di `dataset/data.yaml` agar absolut:
-
-```yaml
-train: /path/ke/apd_project/dataset/train/images
-val:   /path/ke/apd_project/dataset/valid/images
-test:  /path/ke/apd_project/dataset/test/images
-
-nc: 7
-names: ['boots', 'helmet', 'no boots', 'no helmet', 'no vest', 'person', 'vest']
+# Harus muncul:
+# (.venv) PS C:\apd_project_kelompok04\apd_project>
 ```
 
 ---
 
-## 🚀 Cara Menjalankan
+## Langkah 1 — Jalankan Backend API
 
-### A. Training Model
-
-```bash
-# Training dasar (yolov8n – paling cepat)
-python scripts/train.py --model yolov8n.pt --epochs 50
-
-# Training dengan model lebih besar (rekomendasi untuk GPU RTX 3050+)
-python scripts/train.py --model yolov8s.pt --epochs 100 --batch 16
-
-# Argumen lengkap
-python scripts/train.py \
-  --model yolov8n.pt \
-  --epochs 100 \
-  --imgsz 640 \
-  --batch 16 \
-  --device 0 \
-  --name apd_kelompok04
-```
-
-Best weights akan tersimpan di: `runs/train/apd_kelompok04/weights/best.pt`
-
----
-
-### B. Evaluasi Model
+**Buka Terminal 1**, jalankan:
 
 ```bash
-python scripts/evaluate.py \
-  --weights runs/train/apd_kelompok04/weights/best.pt \
-  --split test \
-  --save_json
+pip install fastapi uvicorn python-multipart
+uvicorn app.backend:app --host 0.0.0.0 --port 8000 --reload
 ```
 
-Output:
+**Verifikasi berhasil:**
+- Buka browser → `http://localhost:8000/docs`
+- Swagger UI harus muncul dengan semua endpoint
+
+**Endpoint yang tersedia:**
 ```
-  mAP@0.5       : 0.8743  ✅ LULUS target ≥ 0.80
-  mAP@0.5:0.95  : 0.5821
-  Precision     : 0.8512
-  Recall        : 0.8234
-  F1-Score      : 0.8371
+POST   /api/v1/violations         → Kirim data pelanggaran
+GET    /api/v1/violations         → Ambil semua pelanggaran
+GET    /api/v1/violations/{id}    → Detail satu pelanggaran
+DELETE /api/v1/violations/{id}    → Hapus pelanggaran
+GET    /api/v1/stats/summary      → Statistik kepatuhan
+GET    /api/v1/stats/per-type     → Tren per jenis APD
 ```
 
 ---
 
-### C. Deteksi Real-Time (Webcam)
+## Langkah 2 — Jalankan Deteksi Real-Time
+
+**Buka Terminal 2 baru**, jalankan:
 
 ```bash
-# Webcam default
-python scripts/detect_realtime.py \
-  --weights runs/train/apd_kelompok04/weights/best.pt
+# Webcam default (kamera bawaan laptop)
+python scripts/detect_realtime.py --weights best.pt
+
+# Kamera eksternal
+python scripts/detect_realtime.py --weights best.pt --source 1
 
 # IP Camera / RTSP
-python scripts/detect_realtime.py \
-  --weights best.pt \
-  --source rtsp://192.168.1.100/stream \
-  --conf 0.60
+python scripts/detect_realtime.py --weights best.pt --source rtsp://192.168.1.x/stream
+
+# Dengan area dan kamera spesifik
+python scripts/detect_realtime.py --weights best.pt --area "Area A" --camera "Kamera 1"
 ```
 
-Tekan `q` untuk keluar.
+**Verifikasi berhasil:**
+- Jendela kamera terbuka
+- Bounding box hijau = patuh, merah = pelanggaran
+- Di Terminal 1 (backend) muncul: `POST /api/v1/violations → 201`
+- Di Terminal 2 muncul: `✅ Berhasil: ['no helmet'] | ID: xxxx`
+
+**Kontrol:**
+- Tekan `Q` untuk berhenti
 
 ---
 
-### D. Dashboard Monitoring
+## Langkah 3 — Jalankan Dashboard
 
+**Buka Terminal 3 baru**, pilih salah satu:
+
+### Opsi A — Streamlit (lengkap, butuh server)
 ```bash
 streamlit run app/dashboard.py
 ```
+Buka browser → `http://localhost:8501`
 
-Buka browser: `http://localhost:8501`
-
----
-
-### E. Gunakan Jupyter Notebook
-
+### Opsi B — HTML (langsung, tanpa server)
 ```bash
-jupyter notebook notebooks/APD_Training_Kelompok04.ipynb
+# Windows — buka langsung di browser
+start app/dashboard.html
 ```
-
-Notebook berisi alur lengkap: dataset → training → evaluasi → visualisasi → export.
+Atau klik 2x file `app/dashboard.html` di File Explorer.
 
 ---
 
-## 🐳 Docker (Opsional)
+## Langkah 4 — Setup Notifikasi Telegram (Opsional)
 
+**Buat bot Telegram:**
+1. Buka Telegram → cari `@BotFather`
+2. Ketik `/newbot` → ikuti instruksi
+3. Simpan token yang diberikan
+
+**Dapatkan Chat ID:**
+1. Start bot kamu di Telegram
+2. Buka: `https://api.telegram.org/bot<TOKEN>/getUpdates`
+3. Catat angka `chat.id`
+
+**Set environment variable sebelum jalankan deteksi:**
 ```bash
-# Jalankan semua layanan (deteksi + dashboard + database)
-docker-compose up -d
-
-# Lihat log
-docker-compose logs -f
-```
-
----
-
-## 📊 Kelas Deteksi
-
-| ID | Kelas       | Tipe           | Warna BBox |
-|----|-------------|----------------|------------|
-| 0  | boots       | ✅ Kepatuhan   | Hijau      |
-| 1  | helmet      | ✅ Kepatuhan   | Hijau      |
-| 2  | no boots    | 🔴 Pelanggaran | Merah      |
-| 3  | no helmet   | 🔴 Pelanggaran | Merah      |
-| 4  | no vest     | 🔴 Pelanggaran | Merah      |
-| 5  | person      | ⚪ Referensi   | Biru       |
-| 6  | vest        | ✅ Kepatuhan   | Hijau      |
-
----
-
-## 📈 Target Performa
-
-| Indikator          | Target        |
-|--------------------|---------------|
-| mAP@0.5            | ≥ 0.80        |
-| FPS (GPU RTX 3050) | 15–30 FPS     |
-| Latensi notifikasi | < 5 detik     |
-| Auto-capture       | ✅ Aktif       |
-
----
-
-## 🔧 Konfigurasi Notifikasi Email
-
-Edit `utils/notifier.py` atau set environment variables:
-
-```bash
-export SMTP_USER="your@gmail.com"
-export SMTP_PASS="your_app_password"   # Gmail App Password
-export NOTIFY_TO="supervisor@company.com"
-```
-
-Untuk Slack/Teams, set:
-```bash
-export WEBHOOK_URL="https://hooks.slack.com/services/..."
+# Windows PowerShell
+$env:TELEGRAM_TOKEN   = "token_dari_botfather"
+$env:TELEGRAM_CHAT_ID = "chat_id_kamu"
 ```
 
 ---
 
-## 📦 Dataset
+## Langkah 5 — Setup Database PostgreSQL (Opsional)
 
-- **Sumber**: Roboflow – [helmet-vest-and-boots-detection v8](https://universe.roboflow.com/souha-h2gyn/helmet-vest-and-boots-detection/dataset/8)
-- **Lisensi**: Public Domain
-- **Total gambar**: ~2.098 (train: 1.685, valid: 142, test: 271)
-- **Kelas**: 7 (3 kepatuhan + 3 pelanggaran + 1 person)
+Jalankan PostgreSQL via Docker:
+
+```bash
+docker-compose up -d db
+```
+
+Verifikasi:
+```bash
+docker ps
+# Harus muncul container apd_postgres running
+```
+
+Set environment variable:
+```bash
+$env:DB_HOST = "localhost"
+$env:DB_PORT = "5432"
+$env:DB_NAME = "apd_monitor"
+$env:DB_USER = "postgres"
+$env:DB_PASS = "postgres"
+```
 
 ---
 
-| Aqilah Akma            | 235150301111017 | System Integrator        |
+## Ringkasan — Jalankan Semua Sekaligus
+
+Buka **3 terminal terpisah** di VSCode, jalankan berurutan:
+
+```
+Terminal 1 — Backend API:
+  uvicorn app.backend:app --host 0.0.0.0 --port 8000 --reload
+
+Terminal 2 — Deteksi Kamera:
+  python scripts/detect_realtime.py --weights best.pt
+
+Terminal 3 — Dashboard:
+  streamlit run app/dashboard.py
+```
+
+---
+
+## Cek Status Sistem
+
+| Komponen | URL / Cara Cek |
+|---|---|
+| Backend API | `http://localhost:8000/docs` |
+| Dashboard Streamlit | `http://localhost:8501` |
+| Data pelanggaran | `http://localhost:8000/api/v1/violations` |
+| Statistik hari ini | `http://localhost:8000/api/v1/stats/summary` |
+| Log JSON | `captures/violation_log.json` |
+| Gambar bukti | folder `captures/` |
+
+---
+
+## Troubleshooting
+
+**Error: `No module named 'utils'`**
+```bash
+$env:PYTHONPATH = "C:\apd_project_kelompok04\apd_project"
+```
+
+**Error: `streamlit not found`**
+```bash
+python -m streamlit run app/dashboard.py
+```
+
+**Error: `Could not open camera`**
+```bash
+# Coba source 0 atau 1
+python scripts/detect_realtime.py --weights best.pt --source 1
+```
+
+**Error: `Invalid CUDA device=0`**
+```bash
+# Tidak ada GPU, pakai CPU
+python scripts/detect_realtime.py --weights best.pt --device cpu
+```
+
+**Backend tidak bisa diakses dari terminal deteksi:**
+- Pastikan Terminal 1 (backend) sudah jalan dulu
+- Cek `http://localhost:8000` bisa dibuka di browser
+
+---
+
+## Evaluasi Model
+
+Jalankan untuk mendapatkan mAP, precision, recall:
+
+```bash
+python scripts/evaluate.py --weights best.pt --split test --save_json
+```
+
+Hasil tersimpan di `runs/eval_results.json`.
+
+---
+
+## Tim Pengembang
+
+| Nama | NIM | Peran |
+|---|---|---|
+| Elvin Darrels Markho | 235150201111011 | Sistem & Bisnis |
+| Rafly Januar Raharjo | 235150401111050 | AI Logic & Algoritma |
+| Muhamad Fazri Supani | 235150701111019 | Backend & Deployment |
+| Zidan Kusuma Putra W. | 235150307111002 | Computer Vision Engineer |
+| Andan Riski Mustari | 235150301111002 | Video & Camera Engineer |
+| Aqilah Akma | 235150301111017 | System Integrator |
+
+---
+
+*Universitas Brawijaya – Fakultas Ilmu Komputer – 2026*
